@@ -2,6 +2,8 @@
 
 A production-ready landing site demo for The Table, a hospitality movement organizing mission-driven dinners around the questions that matter, inspired by William Wilberforce's Clapham dining fellowship.
 
+**Live demo:** https://the-table-redesign.vercel.app
+
 This demo establishes the visual and UX direction for the main platform ([theTABLE](https://github.com/charlieknottt/theTABLE)): editorial serif typography (Playfair Display with Lato), an animated hero, and a bento grid presenting ten discussion topics.
 
 ## Features
